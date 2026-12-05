@@ -343,15 +343,22 @@ pub(
 )
 pub(
     31,
-    "Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs (2026)",
+    "Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs (2027)",
     ["- ", ("Seunghan Lee", ME), ", Jun Seo, Junhyeok Kang, Jaehoon Lee, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("arXiv preprint, 2026. [", VEN), ("LINK", "arxiv:2611.26968", "https://arxiv.org/abs/2611.26968", {"size": 11}), ("]", VEN)],
+    ["- In ", ("AAAIW (FinFM), 2027. [", VEN), ("LINK", "arxiv:2611.26968", "https://arxiv.org/abs/2611.26968", {"size": 11}), ("]", VEN)],
 )
 pub(
     30,
-    "Not All Information Is Worth Asking For: Decision-Informed Information Seeking with LLMs (2026)",
+    "Not All Information Is Worth Asking For: Decision-Informed Information Seeking with LLMs (2027)",
     ["- ", ("Seunghan Lee", ME), ", Jun Seo, Junhyeok Kang, Jaehoon Lee, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("arXiv preprint, 2026. [", VEN), ("LINK", "arxiv:2610.32181", "https://arxiv.org/abs/2610.32181", {"size": 11}), ("]", VEN)],
+    [
+        "- In ",
+        ("AAAIW (FinFM), 2027. ", VEN),
+        ("Oral ", ORAL),
+        ("[", VEN),
+        ("LINK", "arxiv:2610.32181", "https://arxiv.org/abs/2610.32181", {"size": 11}),
+        ("]", VEN),
+    ],
 )
 pub(
     29,
