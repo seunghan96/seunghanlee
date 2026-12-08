@@ -97,6 +97,10 @@
   .pubstat .kind{margin-right:1px;}
   .pubstat .sub{color:var(--muted);font-size:13px;}
   .pubstat .note{color:var(--muted);font-size:12.5px;font-style:italic;white-space:nowrap;}
+  .pubstat.bytype.head{margin-bottom:2px;}
+  .pubstat.venues{font-size:13.5px;margin:0 0 9px 28px;}
+  .pubstat.venues .v{display:inline-block;margin-right:14px;white-space:nowrap;}
+  .pubstat.venues .sub{font-size:12.5px;}
   .badge{
     display:inline-block;min-width:34px;text-align:center;
     font-size:12px;font-weight:700;color:#fff;border-radius:4px;
@@ -298,13 +302,32 @@
   <!-- ===== Publications ===== -->
   <section id="publications">
     <h2>Publications</h2>
-    <!-- Keep these counts in sync when a paper is added below. -->
+    <!-- Keep these counts (incl. per-venue rows) in sync when a paper is added below. -->
     <p class="pubstat">
       <b>31</b> papers &nbsp;·&nbsp; <b>23</b> as first author
     </p>
-    <p class="pubstat bytype">
+    <p class="pubstat bytype head">
       <span class="chip"><span class="badge b-c">C</span><span class="kind">Conference</span><b>9</b> <span class="sub">(7)</span></span>
+    </p>
+    <p class="pubstat venues">
+      <span class="v">ICLR <b>2</b> <span class="sub">(2)</span></span>
+      <span class="v">ICML <b>2</b> <span class="sub">(2)</span></span>
+      <span class="v">EMNLP <b>2</b> <span class="sub">(1)</span></span>
+      <span class="v">ICASSP <b>1</b> <span class="sub">(1)</span></span>
+      <span class="v">NeurIPS <b>1</b> <span class="sub">(1)</span></span>
+      <span class="v">KDD <b>1</b> <span class="sub">(0)</span></span>
+    </p>
+    <p class="pubstat bytype head">
       <span class="chip"><span class="badge b-w">W</span><span class="kind">Workshop</span><b>16</b> <span class="sub">(12)</span></span>
+    </p>
+    <p class="pubstat venues">
+      <span class="v">NeurIPS <b>7</b> <span class="sub">(5)</span></span>
+      <span class="v">KDD <b>4</b> <span class="sub">(4)</span></span>
+      <span class="v">AAAI <b>2</b> <span class="sub">(2)</span></span>
+      <span class="v">ICAIF <b>2</b> <span class="sub">(1)</span></span>
+      <span class="v">ICML <b>1</b> <span class="sub">(0)</span></span>
+    </p>
+    <p class="pubstat bytype">
       <span class="chip"><span class="badge b-j">J</span><span class="kind">Journal</span><b>2</b> <span class="sub">(1)</span></span>
       <span class="chip"><span class="badge b-t">T</span><span class="kind">Tech. report</span><b>3</b> <span class="sub">(2)</span></span>
       <span class="chip"><span class="badge b-p">P</span><span class="kind">Preprint</span><b>4</b> <span class="sub">(4)</span></span>
