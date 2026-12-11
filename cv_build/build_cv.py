@@ -336,6 +336,12 @@ LG_CO = ", Jun Seo, Jaehoon Lee, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan
 LG_CO2 = ", Jaehoon Lee, Jun Seo, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, SoonYoung Lee, Wonbin Ahn"
 
 pub(
+    33,
+    "When Does Text Help? Predictive Utility for Time-Series Forecasting (2027)",
+    ["- Joanie Hayoun Chung, ", ("Seunghan Lee", ME), ", Jun Seo, Minjae Kim, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Sungdong Yoo, Soonyoung Lee, Wonbin Ahn"],
+    ["- In ", ("AAAIW (AI4TS), 2027. [TBD]", VEN)],
+)
+pub(
     32,
     "VISOR: A Vision-Language Selector for Multimodal Time-Series Forecasting (2026)",
     ["- ", ("Seunghan Lee", ME), ", Jun Seo, Junhyeok Kang, Jaehoon Lee, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
@@ -423,15 +429,15 @@ pub(
 )
 pub(
     20,
-    "ReasonCast: Towards Explainable Time Series Forecasting with Reasoning (2026)",
+    "ReasonCast: Towards Explainable Time Series Forecasting with Reasoning (2027)",
     ["- ", ("Seunghan Lee", ME), ", Jun Seo, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("arXiv preprint, 2026. [", VEN), ("LINK", "arxiv:2608.01875", "https://arxiv.org/abs/2608.01875", {"size": 11}), ("]", VEN)],
+    ["- In ", ("AAAIW (AI4TS), 2027. [", VEN), ("LINK", "arxiv:2608.01875", "https://arxiv.org/abs/2608.01875", {"size": 11}), ("]", VEN)],
 )
 pub(
     19,
-    "Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting (2026)",
+    "Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting (2027)",
     ["- ", ("Seunghan Lee", ME), ", Jaehoon Lee, Jun Seo, Junhyeok Kang, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("arXiv preprint, 2026. [", VEN), ("LINK", "arxiv:2608.01857", "https://arxiv.org/abs/2608.01857", {"size": 11}), ("]", VEN)],
+    ["- In ", ("AAAIW (AI4TS), 2027. [", VEN), ("LINK", "arxiv:2608.01857", "https://arxiv.org/abs/2608.01857", {"size": 11}), ("]", VEN)],
 )
 pub(
     18,
