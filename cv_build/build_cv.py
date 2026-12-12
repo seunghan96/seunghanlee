@@ -336,6 +336,12 @@ LG_CO = ", Jun Seo, Jaehoon Lee, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan
 LG_CO2 = ", Jaehoon Lee, Jun Seo, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, SoonYoung Lee, Wonbin Ahn"
 
 pub(
+    34,
+    "Chronos-iEEG: One Frozen Encoder for Every Omni-iEEG Task with Morlet Spectral Features (2027)",
+    ["- Sangjun Han, Jaebin Lee, Junhyeok Kang, Minjae Kim, ", ("Seunghan Lee", ME), ", Jaehoon Lee, Jun Seo, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Sungdong Yoo, Hankook Lee, Soonyoung Lee, Wonbin Ahn"],
+    ["- In ", ("AAAIW (MEDWM), 2027. [TBD]", VEN)],
+)
+pub(
     33,
     "When Does Text Help? Predictive Utility for Time-Series Forecasting (2027)",
     ["- Joanie Hayoun Chung, ", ("Seunghan Lee", ME), ", Jun Seo, Minjae Kim, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Sungdong Yoo, Soonyoung Lee, Wonbin Ahn"],
