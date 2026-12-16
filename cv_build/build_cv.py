@@ -394,7 +394,7 @@ pub(
     26,
     "Composite Kernel Decomposition of Gaussian Process for Time-Series Foundation Models (2026)",
     ["- Sangjun Han, Hyunoh Yeo, Joanie Hayoun Chung, Junhyeok Kang, ", ("Seunghan Lee", ME), ", Jaehoon Lee, Jun Seo, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Minjae Kim, Sungdong Yoo, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("NeurIPSW (FMTS), 2026. [TBD]", VEN)],
+    ["- In ", ("NeurIPSW (FMTS), 2026. [", VEN), ("LINK", "openreview:8UB3aaDr0s", "https://openreview.net/forum?id=8UB3aaDr0s", {"size": 11}), ("]", VEN)],
 )
 pub(
     25,
