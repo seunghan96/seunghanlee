@@ -376,7 +376,7 @@ pub(
     29,
     "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days (2026)",
     ["- Hyunoh Yeo, Jaehoon Lee, ", ("Seunghan Lee", ME), ", Jun Seo, Junhyeok Kang, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Sangjun Han, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("ICAIFW (AI-Driven Market Microstructure in Centralized and Decentralized Finance), 2026. [TBD]", VEN)],
+    ["- In ", ("ICAIFW (AI-Driven Market Microstructure in Centralized and Decentralized Finance), 2026. [", VEN), ("LINK", "arxiv:2612.21344", "https://arxiv.org/abs/2612.21344", {"size": 11}), ("]", VEN)],
 )
 pub(
     28,
