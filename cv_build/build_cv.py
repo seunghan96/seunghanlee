@@ -380,9 +380,9 @@ pub(
 )
 pub(
     28,
-    "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection (2026)",
+    "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection (2027)",
     ["- ", ("Seunghan Lee", ME), ", Jun Seo, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("arXiv preprint, 2026. [", VEN), ("LINK", "arxiv:2610.16219", "https://arxiv.org/abs/2610.16219", {"size": 11}), ("]", VEN)],
+    ["- In ", ("ICLR, 2027. [", VEN), ("LINK", "arxiv:2610.16219", "https://arxiv.org/abs/2610.16219", {"size": 11}), ("]", VEN)],
 )
 pub(
     27,
