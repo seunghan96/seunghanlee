@@ -423,9 +423,10 @@ pub(
 )
 pub(
     22,
-    "Explaining Time Series Forecasting with Horizon-Resolved Attribution (2026)",
+    "Explaining Time Series Forecasting with Horizon-Resolved Attribution (2027)",
     ["- ", ("Seunghan Lee", ME), ", Jun Seo, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("NeurIPSW (XAI4Science), 2026. [", VEN), ("LINK", "arxiv:2609.12639", "https://arxiv.org/abs/2609.12639", {"size": 11}), ("]", VEN)],
+    ["- In ", ("ICLR, 2027. [", VEN), ("LINK", "arxiv:2609.12639", "https://arxiv.org/abs/2609.12639", {"size": 11}), ("]", VEN)],
+    extras=[[("- Preliminary version: NeurIPSW (XAI4Science), 2026.", VEN)]],
 )
 pub(
     21,
