@@ -111,6 +111,8 @@
   .b-j{background:var(--badge-j);}
   .b-p{background:var(--badge-p);}
   .b-t{background:var(--badge-t);}
+  .b-u{background:transparent;color:var(--muted);border:1px dashed var(--muted);}
+  .pubstat.review{margin-top:12px;}
   .pub{display:flex;gap:12px;margin-bottom:16px;}
   .pub .tag{flex:0 0 62px;padding-top:1px;white-space:nowrap;}
   /* dual-venue (conference + workshop) papers: two badges on one line */
@@ -334,6 +336,16 @@
       <span class="chip"><span class="badge b-t">T</span><span class="kind">Tech. report</span><b>3</b> <span class="sub">(2)</span></span>
       <span class="chip"><span class="badge b-p">P</span><span class="kind">Preprint</span><b>1</b> <span class="sub">(1)</span></span>
       <span class="note">Total (first-author)</span>
+    </p>
+    <p class="pubstat bytype head review">
+      <span class="chip"><span class="badge b-u">U</span><span class="kind">Under review</span><b>13</b> <span class="sub">(7)</span></span>
+    </p>
+    <p class="pubstat venues">
+      <span class="v">AISTATS 2027 <b>3</b> <span class="sub">(3)</span></span>
+      <span class="v">WWW 2027 <b>3</b> <span class="sub">(0)</span></span>
+      <span class="v">NAACL 2027 <b>2</b> <span class="sub">(1)</span></span>
+      <span class="v">NAACL 2027 Industry <b>4</b> <span class="sub">(2)</span></span>
+      <span class="v">CVPR 2027 <b>1</b> <span class="sub">(1)</span></span>
     </p>
     <p class="legend">
       <span class="eq">* Equal contribution &nbsp; † Co-corresponding author</span>
