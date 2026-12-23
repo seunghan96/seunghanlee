@@ -343,9 +343,9 @@ pub(
 )
 pub(
     33,
-    "When Does Text Help? Predictive Utility for Time-Series Forecasting (2027)",
+    "When Does Text Help? Learning Predictive Utility for Text-Augmented Time-Series Forecasting (2027)",
     ["- Joanie Hayoun Chung, ", ("Seunghan Lee", ME), ", Jun Seo, Minjae Kim, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Sungdong Yoo, Soonyoung Lee, Wonbin Ahn"],
-    ["- In ", ("AAAIW (AI4TS), 2027. [TBD]", VEN)],
+    ["- In ", ("AAAIW (AI4TS), 2027. [", VEN), ("LINK", "arxiv:2612.33984", "https://arxiv.org/abs/2612.33984", {"size": 11}), ("]", VEN)],
 )
 pub(
     32,
