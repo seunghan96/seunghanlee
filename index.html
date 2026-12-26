@@ -75,7 +75,7 @@
   .news .who{flex:0 0 auto;color:var(--muted);font-size:13px;font-style:italic;white-space:nowrap;padding-left:10px;}
   .hsub{font-size:inherit;font-weight:inherit;color:inherit;}
   /* Co-author news in muted grey; first-author stays in the body colour. */
-  .news li.co .what,.nlegend .co{color:var(--co);}
+  .news .fa,.nlegend .fa{color:var(--link);}
   .news li.year{font-weight:700;margin:12px 0 5px;}
   .news li.year:first-child{margin-top:0;}
   .news li.year:not(:first-child){border-top:1px solid #e8e8e8;padding-top:10px;}
@@ -252,33 +252,29 @@
 
   <!-- ===== News ===== -->
   <section id="news" class="news">
-    <h2>News <span class="nlegend">First author &nbsp;·&nbsp; <span class="co">Co-author</span></span></h2>
+    <h2>News <span class="nlegend">Total <span class="fa">(First author)</span></span></h2>
     <ul>
       <li class="year">2026</li>
-      <li><span class="when">Dec</span><span class="what">2 papers accepted to <b>ICLR 2027</b>.</span></li>
-      <li><span class="when"></span><span class="what">4 papers accepted to <b>AAAI 2027</b> workshops — 1 <span class="note">Oral</span>.</span></li>
-      <li class="co"><span class="when"></span><span class="what">2 papers accepted to <b>AAAI 2027</b> workshops.</span></li>
-      <li><span class="when">Oct</span><span class="what">1 paper accepted to an <b>ICAIF 2026</b> workshop — 1 <span class="note">Oral</span>.</span></li>
-      <li class="co"><span class="when"></span><span class="what">1 paper accepted to an <b>ICAIF 2026</b> workshop.</span></li>
-      <li><span class="when"></span><span class="what">1 paper accepted to a <b>NeurIPS 2026</b> workshop.</span></li>
-      <li class="co"><span class="when"></span><span class="what">2 papers accepted to a <b>NeurIPS 2026</b> workshop.</span></li>
+      <li><span class="when">Dec</span><span class="what"><b>2</b> <span class="fa">(2)</span> papers accepted to <b>ICLR 2027</b>.</span></li>
+      <li><span class="when"></span><span class="what"><b>6</b> <span class="fa">(4)</span> papers accepted to <b>AAAI 2027</b> workshops — <span class="note">1</span> <span class="fa">(1)</span> <span class="note">Oral</span>.</span></li>
+      <li><span class="when">Oct</span><span class="what"><b>2</b> <span class="fa">(1)</span> papers accepted to an <b>ICAIF 2026</b> workshop — <span class="note">1</span> <span class="fa">(1)</span> <span class="note">Oral</span>.</span></li>
+      <li><span class="when"></span><span class="what"><b>3</b> <span class="fa">(1)</span> papers accepted to a <b>NeurIPS 2026</b> workshop.</span></li>
       <li><span class="when">Sep</span><span class="what">Released the <b>EXAONE Demand 1.0</b> technical report.</span></li>
-      <li><span class="when">Aug</span><span class="what">1 paper accepted to <b>EMNLP 2026</b>.</span></li>
-      <li class="co"><span class="when"></span><span class="what">1 paper accepted to <b>EMNLP 2026</b>.</span></li>
+      <li><span class="when">Aug</span><span class="what"><b>2</b> <span class="fa">(1)</span> papers accepted to <b>EMNLP 2026</b>.</span></li>
       <li><span class="when"></span><span class="what">Released the <b>EXAONE Finance 1.0</b> technical report.</span></li>
-      <li><span class="when">Jun</span><span class="what">4 papers accepted to <b>KDD 2026</b> workshops — 4 <span class="note">Oral</span>.</span></li>
-      <li class="co"><span class="when">May</span><span class="what">1 paper accepted to <b>KDD 2026</b>.</span></li>
-      <li><span class="when">Apr</span><span class="what">1 paper accepted to <b>ICML 2026</b>.</span></li>
-      <li><span class="when">Jan</span><span class="what">1 paper accepted to <b>ICASSP 2026</b>.</span></li>
+      <li><span class="when">Jun</span><span class="what"><b>4</b> <span class="fa">(4)</span> papers accepted to <b>KDD 2026</b> workshops — <span class="note">4</span> <span class="fa">(4)</span> <span class="note">Oral</span>.</span></li>
+      <li><span class="when">May</span><span class="what"><b>1</b> <span class="fa">(0)</span> paper accepted to <b>KDD 2026</b>.</span></li>
+      <li><span class="when">Apr</span><span class="what"><b>1</b> <span class="fa">(1)</span> paper accepted to <b>ICML 2026</b>.</span></li>
+      <li><span class="when">Jan</span><span class="what"><b>1</b> <span class="fa">(1)</span> paper accepted to <b>ICASSP 2026</b>.</span></li>
       <li class="year">2025</li>
-      <li class="co"><span class="when">Jun</span><span class="what">1 paper accepted to an <b>ICML 2025</b> workshop.</span></li>
-      <li><span class="when">May</span><span class="what">1 paper accepted to <b>ICML 2025</b>.</span></li>
+      <li><span class="when">Jun</span><span class="what"><b>1</b> <span class="fa">(0)</span> paper accepted to an <b>ICML 2025</b> workshop.</span></li>
+      <li><span class="when">May</span><span class="what"><b>1</b> <span class="fa">(1)</span> paper accepted to <b>ICML 2025</b>.</span></li>
       <li class="year">2024</li>
-      <li><span class="when">Oct</span><span class="what">2 papers accepted to a <b>NeurIPS 2024</b> workshop — 1 <span class="note">Oral</span>.</span></li>
-      <li><span class="when">Sep</span><span class="what">1 paper accepted to <b>NeurIPS 2024</b>.</span></li>
-      <li><span class="when">Jan</span><span class="what">2 papers accepted to <b>ICLR 2024</b> — 1 <span class="note">Spotlight</span>.</span></li>
+      <li><span class="when">Oct</span><span class="what"><b>2</b> <span class="fa">(2)</span> papers accepted to a <b>NeurIPS 2024</b> workshop — <span class="note">1</span> <span class="fa">(1)</span> <span class="note">Oral</span>.</span></li>
+      <li><span class="when">Sep</span><span class="what"><b>1</b> <span class="fa">(1)</span> paper accepted to <b>NeurIPS 2024</b>.</span></li>
+      <li><span class="when">Jan</span><span class="what"><b>2</b> <span class="fa">(2)</span> papers accepted to <b>ICLR 2024</b> — <span class="note">1</span> <span class="fa">(1)</span> <span class="note">Spotlight</span>.</span></li>
       <li class="year">2023</li>
-      <li><span class="when">Oct</span><span class="what">2 papers accepted to a <b>NeurIPS 2023</b> workshop — 1 <span class="note">Oral</span>.</span></li>
+      <li><span class="when">Oct</span><span class="what"><b>2</b> <span class="fa">(2)</span> papers accepted to a <b>NeurIPS 2023</b> workshop — <span class="note">1</span> <span class="fa">(1)</span> <span class="note">Oral</span>.</span></li>
     </ul>
   </section>
 
